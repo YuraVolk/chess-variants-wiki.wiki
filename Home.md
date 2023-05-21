@@ -27,4 +27,5 @@ Extending allows for a very simple addition of:
 * FEN Data Tags
 * Pieces
 * Metadata Tags
+* Computer Controlled Players
 All possible to customize through exposed functions that alter the static state storing static references to all of the above. 
